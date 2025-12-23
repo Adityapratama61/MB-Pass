@@ -1,0 +1,501 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===========================
+   REGISTER CONTAINER - SPLIT SCREEN
+=========================== */
+
+.register-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+/* ===========================
+   LEFT SIDE - IMAGE BACKGROUND
+=========================== */
+
+.left-side {
+    background: linear-gradient(rgba(30, 60, 40, 0.75), rgba(20, 40, 30, 0.85)), 
+                url('../../images/background.jpg') center/cover;
+    display: flex;
+    flex-direction: column;
+    padding: 48px;
+    color: white;
+    position: relative;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: auto;
+}
+
+.logo img {
+    width: 80px;
+    height: auto;
+}
+
+
+.logo i {
+    font-size: 28px;
+}
+
+/* Welcome Text */
+.welcome-text {
+    margin-bottom: 60px;
+}
+
+.welcome-text h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.welcome-text p {
+    font-size: 16px;
+    line-height: 1.6;
+    opacity: 0.95;
+    font-weight: 300;
+    margin-bottom: 32px;
+}
+
+/* Features List */
+.features-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.feature-item i {
+    font-size: 20px;
+    color: #4caf50;
+}
+
+/* ===========================
+   RIGHT SIDE - REGISTER FORM
+=========================== */
+
+.right-side {
+    background: #f9f9f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    overflow-y: auto;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 480px;
+}
+
+/* Back Link */
+.back-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #1a1a1a;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 32px;
+    transition: color 0.3s;
+}
+
+.back-link:hover {
+    color: #2e7d32;
+}
+
+.back-link i {
+    font-size: 16px;
+}
+
+/* Form Content */
+.form-content {
+    background: white;
+    padding: 40px 36px;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form-content h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 28px;
+}
+
+/* Form Row - 2 Columns */
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 500;
+    color: #1a1a1a;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 11px 14px;
+    font-size: 14px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s;
+    background: #fafafa;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #2e7d32;
+    background: white;
+}
+
+.form-group input::placeholder {
+    color: #999;
+}
+
+/* Password Wrapper */
+.password-wrapper {
+    position: relative;
+}
+
+.password-wrapper input {
+    padding-right: 48px;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #999;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.toggle-password:hover {
+    color: #666;
+}
+
+.toggle-password i {
+    font-size: 18px;
+}
+
+/* Terms Checkbox */
+.terms-checkbox {
+    margin-bottom: 24px;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.checkbox-container input[type="checkbox"] {
+    display: none;
+}
+
+.checkbox-custom {
+    width: 18px;
+    height: 18px;
+    min-width: 18px;
+    border: 2px solid #d0d0d0;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s;
+    margin-top: 2px;
+}
+
+.checkbox-container input[type="checkbox"]:checked + .checkbox-custom {
+    background: #2e7d32;
+    border-color: #2e7d32;
+}
+
+.checkbox-container input[type="checkbox"]:checked + .checkbox-custom::after {
+    content: '\f00c';
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    color: white;
+    font-size: 10px;
+}
+
+.checkbox-text {
+    font-size: 12px;
+    color: #666;
+    line-height: 1.5;
+}
+
+.link-green {
+    color: #2e7d32;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.link-green:hover {
+    text-decoration: underline;
+}
+
+/* Register Button */
+.btn-register {
+    width: 100%;
+    padding: 13px;
+    background: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-family: 'Poppins', sans-serif;
+}
+
+.btn-register:hover {
+    background: #1b5e20;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(46, 125, 50, 0.3);
+}
+
+.btn-register:active {
+    transform: translateY(0);
+}
+
+.btn-register:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Login Link */
+.login-link {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+    color: #666;
+}
+
+.login-link a {
+    color: #2e7d32;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 4px;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* ===========================
+   VALIDATION STATES
+=========================== */
+
+.form-group input.error {
+    border-color: #f44336;
+    background: #ffebee;
+}
+
+.form-group input.success {
+    border-color: #4caf50;
+    background: #e8f5e9;
+}
+
+.error-message {
+    font-size: 11px;
+    color: #f44336;
+    margin-top: 6px;
+    display: none;
+}
+
+.form-group.has-error .error-message {
+    display: block;
+}
+
+/* ===========================
+   LOADING STATE
+=========================== */
+
+.btn-register.loading {
+    position: relative;
+    color: transparent;
+    pointer-events: none;
+}
+
+.btn-register.loading::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    top: 50%;
+    left: 50%;
+    margin-left: -10px;
+    margin-top: -10px;
+    border: 2px solid white;
+    border-radius: 50%;
+    border-top-color: transparent;
+    animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+@media (max-width: 1024px) {
+    .left-side {
+        padding: 40px;
+    }
+
+    .welcome-text h1 {
+        font-size: 40px;
+    }
+
+    .welcome-text p {
+        font-size: 15px;
+    }
+
+    .feature-item {
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 768px) {
+    .register-container {
+        grid-template-columns: 1fr;
+    }
+
+    .left-side {
+        display: none;
+    }
+
+    .right-side {
+        padding: 20px;
+    }
+
+    .form-content {
+        padding: 32px 24px;
+    }
+
+    .form-content h2 {
+        font-size: 28px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-content {
+        padding: 28px 20px;
+    }
+
+    .form-content h2 {
+        font-size: 24px;
+    }
+
+    .welcome-text h1 {
+        font-size: 32px;
+    }
+}
+
+/* ===========================
+   PASSWORD STRENGTH INDICATOR
+=========================== */
+
+.password-strength {
+    margin-top: 8px;
+    display: none;
+}
+
+.password-strength.show {
+    display: block;
+}
+
+.strength-meter {
+    height: 4px;
+    background: #f0f0f0;
+    border-radius: 2px;
+    overflow: hidden;
+    margin-bottom: 6px;
+}
+
+.strength-meter-fill {
+    height: 100%;
+    width: 0%;
+    transition: all 0.3s;
+    border-radius: 2px;
+}
+
+.strength-meter-fill.weak {
+    width: 33%;
+    background: #f44336;
+}
+
+.strength-meter-fill.medium {
+    width: 66%;
+    background: #ff9800;
+}
+
+.strength-meter-fill.strong {
+    width: 100%;
+    background: #4caf50;
+}
+
+.strength-text {
+    font-size: 11px;
+    color: #666;
+}

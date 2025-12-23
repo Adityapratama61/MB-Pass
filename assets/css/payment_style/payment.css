@@ -1,0 +1,413 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f4f3ef;
+}
+
+/* header */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: #102210;
+    height: 70px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo img{
+    width: 40px;
+    height: auto;
+}
+
+.header-button ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.header-button ul li a {
+    text-decoration: none;
+    color: #f6f8f6;
+    font-weight: 400;
+    font-size: 18px;
+    transition: color 0.3s ease;
+}
+
+.header-button ul li a:hover {
+    color: #4caf50;
+}
+
+.auth{
+    display: flex;
+    gap: 20px;
+}
+
+.auth a{
+    text-decoration: none;
+    color: #f6f8f6;
+    font-weight: 400;
+    font-size: 18px;
+}
+
+.auth a i{
+    margin-right: 8px;
+}
+
+.auth a:hover{
+    color: #4caf50;
+}
+
+.payment-page{
+    padding: 30px;
+    background: #f5f5f5;
+}
+
+.payment-header h2{
+    margin-bottom: 6px;
+}
+
+.payment-header p{
+    max-width: 600px;
+    font-size: 14px;
+    color: #555;
+}
+
+.payment-wrapper{
+    display: grid;
+    grid-template-columns: 1fr 1.4fr;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+/* CARD UMUM */
+.card{
+    background: #fff;
+    border: 1.5px solid #000;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.card h3{
+    margin-bottom: 15px;
+}
+
+/* RINGKASAN */
+.total h2{
+    margin: 5px 0;
+    color: #2f7a44;
+}
+
+.timer{
+    font-size: 12px;
+    color: #c0392b;
+    margin-top: 5px;
+}
+
+.summary-list{
+    list-style: none;
+    padding: 0;
+    margin: 15px 0;
+}
+
+.summary-list li{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.help-box{
+    background: #f1f1f1;
+    border-radius: 10px;
+    padding: 12px;
+    font-size: 13px;
+}
+
+.help-box a{
+    color: #2f7a44;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* TRANSFER */
+.subtext{
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.bank{
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 12px;
+}
+
+.bank.active{
+    border-color: #2f7a44;
+    background: #f6fff9;
+}
+
+.bank-header{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.rekening{
+    margin-top: 10px;
+}
+
+.va{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 6px 0;
+}
+
+.va button{
+    border: none;
+    background: #2f7a44;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.note{
+    font-size: 12px;
+    color: #555;
+    margin-top: 8px;
+}
+
+/* UPLOAD */
+.upload-box{
+    margin-top: 15px;
+}
+
+.upload-area{
+    border: 2px dashed #ccc;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+}
+
+.upload-area small{
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+}
+
+/* BUTTON */
+.submit-btn{
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    background: #2f7a44;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-btn:hover{
+    opacity: 0.9;
+}
+
+.terms{
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 11px;
+    color: #777;
+}
+
+.terms a{
+    color: #2f7a44;
+    text-decoration: none;
+}
+
+
+/* --- FOOTER STYLES --- */
+footer {
+    background-color: #102210; /* Warna hijau gelap sesuai header */
+    color: #f6f8f6;
+    padding: 80px 50px 30px 50px;
+    font-size: 15px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-column.branding {
+    flex: 1.5;
+}
+
+/* Logo Box Style */
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.logo-box {
+    background-color: #4caf50;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    font-size: 20px;
+}
+
+.logo-box img {
+    width: 24px;
+    height: auto;
+}
+
+.logo-text h3 {
+    font-size: 18px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.logo-text p {
+    font-size: 12px;
+    margin: 0;
+    opacity: 0.8;
+}
+
+.footer-desc {
+    line-height: 1.6;
+    opacity: 0.7;
+    max-width: 300px;
+}
+
+/* Header Kolom */
+.footer-column h4 {
+    font-size: 18px;
+    margin-bottom: 25px;
+    position: relative;
+    font-weight: 600;
+}
+
+/* List & Links */
+.footer-column ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 12px;
+}
+
+.footer-column ul li a {
+    text-decoration: none;
+    color: #f6f8f6;
+    opacity: 0.7;
+    transition: 0.3s;
+}
+
+.footer-column ul li a:hover {
+    opacity: 1;
+    color: #4caf50;
+}
+
+.contact-info li {
+    display: flex;
+    gap: 10px;
+    opacity: 0.7;
+    line-height: 1.4;
+}
+
+/* Social Media */
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.social-links a {
+    width: 35px;
+    height: 35px;
+    background: rgba(255,255,255,0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    background: #4caf50;
+}
+
+/* Emergency Highlight */
+.emergency p {
+    font-size: 13px;
+    opacity: 0.6;
+    margin-bottom: 5px;
+}
+
+.phone-highlight {
+    color: #4caf50;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/* Bottom Copyright */
+.footer-bottom {
+    text-align: center;
+    margin-top: 60px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    font-size: 14px;
+    opacity: 0.5;
+}
+
+.payment-method {
+    margin-bottom: 15px;
+}
+
+.payment-method label {
+    font-size: 14px;
+}
+
+.payment-method select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-top: 6px;
+    font-family: 'Poppins', sans-serif;
+}
